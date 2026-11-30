@@ -1,0 +1,117 @@
+2026-11-30 18:29:33 [INFO] Starting literature run for [2026-11-23, 2026-11-30)
+2026-11-30 18:29:33 [INFO] Querying OpenAlex: Nature page 1
+2026-11-30 18:29:33 [INFO] Querying OpenAlex: Nature page 2
+2026-11-30 18:29:33 [INFO] Retrieved 99 dated works from Nature
+2026-11-30 18:29:33 [INFO] Querying OpenAlex: Nature Energy page 1
+2026-11-30 18:29:34 [INFO] Retrieved 3 dated works from Nature Energy
+2026-11-30 18:29:34 [INFO] Querying OpenAlex: Nature Catalysis page 1
+2026-11-30 18:29:34 [INFO] Retrieved 1 dated works from Nature Catalysis
+2026-11-30 18:29:34 [INFO] Querying OpenAlex: Nature Sustainability page 1
+2026-11-30 18:29:34 [INFO] Retrieved 2 dated works from Nature Sustainability
+2026-11-30 18:29:34 [INFO] Querying OpenAlex: Nature Materials page 1
+2026-11-30 18:29:34 [INFO] Retrieved 4 dated works from Nature Materials
+2026-11-30 18:29:34 [INFO] Querying OpenAlex: Nature Nanotechnology page 1
+2026-11-30 18:29:34 [INFO] Retrieved 4 dated works from Nature Nanotechnology
+2026-11-30 18:29:34 [INFO] Querying OpenAlex: Nature Chemistry page 1
+2026-11-30 18:29:34 [INFO] Retrieved 8 dated works from Nature Chemistry
+2026-11-30 18:29:34 [INFO] Querying OpenAlex: Nature Chemical Biology page 1
+2026-11-30 18:29:34 [INFO] Retrieved 13 dated works from Nature Chemical Biology
+2026-11-30 18:29:34 [INFO] Querying OpenAlex: Nature Communications page 1
+2026-11-30 18:29:35 [INFO] Querying OpenAlex: Nature Communications page 2
+2026-11-30 18:29:35 [INFO] Querying OpenAlex: Nature Communications page 3
+2026-11-30 18:29:36 [INFO] Retrieved 135 dated works from Nature Communications
+2026-11-30 18:29:36 [INFO] Querying OpenAlex: Nature Plants page 1
+2026-11-30 18:29:36 [INFO] Retrieved 10 dated works from Nature Plants
+2026-11-30 18:29:36 [INFO] Querying OpenAlex: Nature Reviews Clean Technology page 1
+2026-11-30 18:29:36 [INFO] Retrieved 0 dated works from Nature Reviews Clean Technology
+2026-11-30 18:29:36 [INFO] Querying OpenAlex: Nature Water page 1
+2026-11-30 18:29:36 [INFO] Retrieved 2 dated works from Nature Water
+2026-11-30 18:29:36 [INFO] Querying OpenAlex: Science page 1
+2026-11-30 18:29:37 [INFO] Retrieved 33 dated works from Science
+2026-11-30 18:29:37 [INFO] Querying OpenAlex: Science Advances page 1
+2026-11-30 18:29:37 [INFO] Querying OpenAlex: Science Advances page 2
+2026-11-30 18:29:37 [INFO] Retrieved 86 dated works from Science Advances
+2026-11-30 18:29:38 [INFO] Querying OpenAlex: Science Translational Medicine page 1
+2026-11-30 18:29:38 [INFO] Retrieved 7 dated works from Science Translational Medicine
+2026-11-30 18:29:38 [INFO] Querying OpenAlex: Cell page 1
+2026-11-30 18:29:38 [INFO] Retrieved 0 dated works from Cell
+2026-11-30 18:29:38 [INFO] Querying OpenAlex: Joule page 1
+2026-11-30 18:29:38 [INFO] Retrieved 0 dated works from Joule
+2026-11-30 18:29:38 [INFO] Querying OpenAlex: Chem page 1
+2026-11-30 18:29:38 [INFO] Retrieved 0 dated works from Chem
+2026-11-30 18:29:38 [INFO] Querying OpenAlex: Chem Catalysis page 1
+2026-11-30 18:29:38 [INFO] Retrieved 0 dated works from Chem Catalysis
+2026-11-30 18:29:38 [INFO] Querying OpenAlex: Matter page 1
+2026-11-30 18:29:38 [INFO] Retrieved 0 dated works from Matter
+2026-11-30 18:29:38 [INFO] Querying OpenAlex: One Earth page 1
+2026-11-30 18:29:38 [INFO] Retrieved 0 dated works from One Earth
+2026-11-30 18:29:38 [INFO] Querying OpenAlex: Renewable and Sustainable Energy Reviews page 1
+2026-11-30 18:29:38 [INFO] Retrieved 20 dated works from Renewable and Sustainable Energy Reviews
+2026-11-30 18:29:38 [INFO] Querying OpenAlex: Chemical Engineering Journal page 1
+2026-11-30 18:29:39 [INFO] Querying OpenAlex: Chemical Engineering Journal page 2
+2026-11-30 18:29:39 [INFO] Retrieved 72 dated works from Chemical Engineering Journal
+2026-11-30 18:29:39 [INFO] Querying OpenAlex: Bioresource Technology page 1
+2026-11-30 18:29:39 [INFO] Retrieved 23 dated works from Bioresource Technology
+2026-11-30 18:29:39 [INFO] Querying OpenAlex: Journal of Cleaner Production page 1
+2026-11-30 18:29:39 [INFO] Querying OpenAlex: Journal of Cleaner Production page 2
+2026-11-30 18:29:39 [INFO] Retrieved 62 dated works from Journal of Cleaner Production
+2026-11-30 18:29:39 [INFO] Querying OpenAlex: Energy page 1
+2026-11-30 18:29:40 [INFO] Retrieved 36 dated works from Energy
+2026-11-30 18:29:40 [INFO] Querying OpenAlex: Fuel page 1
+2026-11-30 18:29:40 [INFO] Querying OpenAlex: Fuel page 2
+2026-11-30 18:29:40 [INFO] Retrieved 97 dated works from Fuel
+2026-11-30 18:29:40 [INFO] Querying OpenAlex: Chemosphere page 1
+2026-11-30 18:29:40 [INFO] Retrieved 4 dated works from Chemosphere
+2026-11-30 18:29:40 [INFO] Querying OpenAlex: Industrial & Engineering Chemistry Research page 1
+2026-11-30 18:29:40 [INFO] Retrieved 48 dated works from Industrial & Engineering Chemistry Research
+2026-11-30 18:29:40 [INFO] Querying OpenAlex: Energy & Fuels page 1
+2026-11-30 18:29:41 [INFO] Retrieved 33 dated works from Energy & Fuels
+2026-11-30 18:29:41 [INFO] Querying OpenAlex: Applied Energy page 1
+2026-11-30 18:29:41 [INFO] Retrieved 38 dated works from Applied Energy
+2026-11-30 18:29:41 [INFO] Querying OpenAlex: Green Chemistry page 1
+2026-11-30 18:29:41 [INFO] Retrieved 1 dated works from Green Chemistry
+2026-11-30 18:29:41 [INFO] Querying OpenAlex: International Journal of Hydrogen Energy page 1
+2026-11-30 18:29:41 [INFO] Querying OpenAlex: International Journal of Hydrogen Energy page 2
+2026-11-30 18:29:41 [INFO] Querying OpenAlex: International Journal of Hydrogen Energy page 3
+2026-11-30 18:29:42 [INFO] Retrieved 127 dated works from International Journal of Hydrogen Energy
+2026-11-30 18:29:42 [INFO] Querying OpenAlex: International Journal of Agricultural and Biological Engineering page 1
+2026-11-30 18:29:42 [INFO] Retrieved 0 dated works from International Journal of Agricultural and Biological Engineering
+2026-11-30 18:29:42 [INFO] Querying OpenAlex: 农业工程学报 page 1
+2026-11-30 18:29:42 [INFO] Retrieved 0 dated works from 农业工程学报
+2026-11-30 18:29:42 [INFO] Querying OpenAlex: Biochemical Engineering Journal page 1
+2026-11-30 18:29:42 [INFO] Retrieved 9 dated works from Biochemical Engineering Journal
+2026-11-30 18:29:42 [INFO] Querying OpenAlex: Frontiers in Microbiology page 1
+2026-11-30 18:29:42 [INFO] Querying OpenAlex: Frontiers in Microbiology page 2
+2026-11-30 18:29:43 [INFO] Retrieved 99 dated works from Frontiers in Microbiology
+2026-11-30 18:29:43 [INFO] Keyword filtering retained 16 of 1076 works
+2026-11-30 18:29:43 [INFO] Historical deduplication retained 16 new papers
+2026-11-30 18:29:43 [INFO] History persisted before report delivery
+2026-11-30 18:29:43 [WARNING] Title translation failed for Repurposing defatted yeast biomass via hydrothermal liquefaction for synthesis and characterization of biocrude and activated hydrochar-based functional material: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:44 [WARNING] Title translation failed for Particle size-dependent regulation of iron-modified biochar on vivianite phosphorus recovery and methanogenesis in anaerobic co-digestion: Synergy and microbial assembly: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:44 [WARNING] Title translation failed for Sodium acetate-driven mixotrophy of Chlorella sorokiniana enables integrated bioremediation, biorefinery and bioflocculation in digested sludge liquor: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:44 [WARNING] Title translation failed for Phosphate removal by zirconium-modified corn-stover biochar: responses to different exposure pathways, deactivation in wastewater, and oxidative reactivation: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:45 [WARNING] Title translation failed for Mn3O4 nanozymes scavenge photocatalytic ROS to enhance photosynthetic CO2 fixation by microalgae-based biohybrid: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:45 [WARNING] Title translation failed for Microalgae-bacteria co-culture further enhances microalgal biodiesel production under salt stress: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:46 [WARNING] Title translation failed for Effects of combined biochar–oxidant treatment on transformations of carbon and nitrogen forms and bacterial community succession during biogas slurry stabilisation: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:46 [WARNING] Title translation failed for A novel oxygen-carrying PDMS/biochar for enhanced removal of polycyclic aromatic hydrocarbons from anoxic water: Coupled adsorption-oxidation-biodegradation mechanisms: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:46 [WARNING] Title translation failed for Pt/C-Catalyzed Hydrotreating of Microalgal Biocrude Distillate Toward Sustainable Aviation Fuel: Nitrogen Transformation, Upgrading, and Blending Performance: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:47 [WARNING] Title translation failed for Microalgae pyrolysis: a critical review of processes, products, and valorization pathways toward biofuels and advanced materials: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:47 [WARNING] Title translation failed for Integrated techno-economic and environmental assessment of microalgae-derived PHB production: Effects of species-dependent biomass composition: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:47 [WARNING] Title translation failed for Biochar-derived dissolved organic matter-enhanced electrokinetic system for efficient and green remediation of real chromium-contaminated soil: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:48 [WARNING] Title translation failed for Machine learning-enabled surrogate life cycle assessment for integrated anaerobic digestion-hydrothermal liquefaction biorefineries: A framework for rapid environmental decision support under data scarcity: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:48 [WARNING] Title translation failed for Efficient biodegradation of di(2-ethylhexyl) phthalate by Gordonia sp. LCF4 with enhanced removal via biochar immobilization: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:48 [WARNING] Title translation failed for In situ calcium–carbon coupling in crab shell biochar for PAH–Cd co-contamination: A coupled material–microbial defense strategy: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:49 [WARNING] Title translation failed for Solid-State Hydrogen Storage at Low Pressure: Materials, Limitations and Realistic Deployment Pathways: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try the translate_batch function
+2026-11-30 18:29:49 [WARNING] Skipping summary without abstract: Repurposing defatted yeast biomass via hydrothermal liquefaction for synthesis and characterization of biocrude and activated hydrochar-based functional material
+2026-11-30 18:29:49 [WARNING] Skipping summary without abstract: Particle size-dependent regulation of iron-modified biochar on vivianite phosphorus recovery and methanogenesis in anaerobic co-digestion: Synergy and microbial assembly
+2026-11-30 18:29:49 [WARNING] Skipping summary without abstract: Sodium acetate-driven mixotrophy of Chlorella sorokiniana enables integrated bioremediation, biorefinery and bioflocculation in digested sludge liquor
+2026-11-30 18:29:49 [WARNING] Skipping summary without abstract: Phosphate removal by zirconium-modified corn-stover biochar: responses to different exposure pathways, deactivation in wastewater, and oxidative reactivation
+2026-11-30 18:29:49 [WARNING] Skipping summary without abstract: Mn3O4 nanozymes scavenge photocatalytic ROS to enhance photosynthetic CO2 fixation by microalgae-based biohybrid
+2026-11-30 18:29:49 [WARNING] Skipping summary without abstract: Microalgae-bacteria co-culture further enhances microalgal biodiesel production under salt stress
+2026-11-30 18:29:49 [WARNING] Skipping summary without abstract: Effects of combined biochar–oxidant treatment on transformations of carbon and nitrogen forms and bacterial community succession during biogas slurry stabilisation
+2026-11-30 18:29:49 [WARNING] Skipping summary without abstract: A novel oxygen-carrying PDMS/biochar for enhanced removal of polycyclic aromatic hydrocarbons from anoxic water: Coupled adsorption-oxidation-biodegradation mechanisms
+2026-11-30 18:29:49 [WARNING] Skipping summary without abstract: Pt/C-Catalyzed Hydrotreating of Microalgal Biocrude Distillate Toward Sustainable Aviation Fuel: Nitrogen Transformation, Upgrading, and Blending Performance
+2026-11-30 18:29:49 [WARNING] Skipping summary without abstract: Microalgae pyrolysis: a critical review of processes, products, and valorization pathways toward biofuels and advanced materials
+2026-11-30 18:29:49 [INFO] Generated report and rebuilt archive index: /home/runner/work/literature-radar/literature-radar/reports/weekly_report_2026-11-30.md
+2026-11-30 18:29:53 [INFO] Email sent successfully
+2026-11-30 18:29:53 [INFO] Run completed; GitHub Actions will commit generated files
