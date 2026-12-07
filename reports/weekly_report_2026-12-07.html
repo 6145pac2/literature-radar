@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="文献雷达第 18 期，共 16 篇论文">
+    <title>文献雷达第 18 期 · 2026-12-07</title>
+    <style>
+:root {
+  color-scheme: light;
+  --ink: #18332d;
+  --muted: #60736e;
+  --brand: #147d64;
+  --brand-dark: #0c5c4a;
+  --accent: #d7a848;
+  --line: #dce7e2;
+  --surface: rgba(255, 255, 255, 0.92);
+  --shadow: 0 18px 50px rgba(24, 51, 45, 0.10);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 0%, rgba(20, 125, 100, 0.12), transparent 32rem),
+    linear-gradient(180deg, #f8fbf9 0%, #eef4f1 100%);
+  font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  line-height: 1.7;
+  min-height: 100vh;
+}
+a { color: inherit; }
+.container { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+.hero { padding: 72px 0 38px; }
+.eyebrow {
+  color: var(--brand);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+h1 { margin: 8px 0 12px; font-size: clamp(2rem, 6vw, 3.8rem); line-height: 1.15; }
+.subtitle { max-width: 680px; color: var(--muted); font-size: 1.05rem; }
+.stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.stat {
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--muted);
+}
+.stat strong { color: var(--ink); }
+.report-grid { display: grid; gap: 18px; padding: 10px 0 72px; }
+.report-card {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.7fr) 1fr auto;
+  gap: 24px;
+  align-items: center;
+  padding: 25px 28px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: 0 8px 24px rgba(24, 51, 45, 0.06);
+  text-decoration: none;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+.report-card:hover, .report-card:focus-visible {
+  transform: translateY(-3px);
+  border-color: rgba(20, 125, 100, 0.45);
+  box-shadow: var(--shadow);
+  outline: none;
+}
+.card-date { font-size: 1.3rem; font-weight: 800; }
+.card-meta { display: flex; flex-wrap: wrap; gap: 10px; color: var(--muted); }
+.card-meta span { padding: 4px 10px; border-radius: 999px; background: #edf6f2; }
+.arrow { color: var(--brand); font-weight: 800; white-space: nowrap; }
+.empty { padding: 48px; border: 1px dashed var(--line); border-radius: 20px; text-align: center; color: var(--muted); }
+.topbar { padding: 22px 0; border-bottom: 1px solid var(--line); background: rgba(248, 251, 249, 0.82); }
+.back-link { color: var(--brand-dark); font-weight: 750; text-decoration: none; }
+.report-shell { padding: 48px 0 80px; }
+.report-header, .paper {
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: 0 8px 28px rgba(24, 51, 45, 0.06);
+}
+.report-header { padding: clamp(24px, 5vw, 44px); margin-bottom: 32px; }
+.report-header h1 { font-size: clamp(1.8rem, 5vw, 3rem); }
+.issue-badge { display: inline-block; padding: 5px 12px; border-radius: 999px; background: #e4f3ed; color: var(--brand-dark); font-weight: 800; }
+.report-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.report-meta span { padding: 7px 12px; border-radius: 10px; background: #f0f5f2; color: var(--muted); }
+.section-title { margin: 38px 0 16px; font-size: 1.45rem; }
+.section-title::before { content: ""; display: inline-block; width: 5px; height: 1.05em; margin-right: 10px; border-radius: 3px; background: var(--accent); vertical-align: -0.12em; }
+.paper { padding: clamp(20px, 4vw, 30px); margin-bottom: 16px; }
+.paper-title { margin: 0 0 12px; font-size: 1.12rem; font-weight: 800; line-height: 1.5; }
+.paper p { margin: 7px 0; color: #405650; }
+.paper .original-title { color: var(--muted); font-style: italic; }
+.paper .summary { margin-top: 14px; padding: 15px 17px; border-left: 4px solid var(--brand); border-radius: 0 12px 12px 0; background: #edf6f2; color: var(--ink); }
+.paper a { color: var(--brand-dark); overflow-wrap: anywhere; }
+footer { padding: 28px 0 48px; color: var(--muted); text-align: center; font-size: 0.9rem; }
+@media (max-width: 700px) {
+  .container { width: min(100% - 24px, 1080px); }
+  .hero { padding-top: 44px; }
+  .report-card { grid-template-columns: 1fr; gap: 10px; padding: 21px; }
+  .arrow { justify-self: start; }
+}
+</style>
+  </head>
+  <body>
+    <nav class="topbar"><div class="container"><a class="back-link" href="../index.html">← 返回历史周报</a></div></nav>
+    <main class="container report-shell">
+      <header class="report-header">
+        <span class="issue-badge">第 18 期 · 共 16 篇</span>
+        <h1>文献雷达周报</h1>
+        <div class="card-date">2026-12-07</div>
+        <div class="report-meta"><span>日期范围：2026-11-30 至 2026-12-07（左闭右开）</span><span>论文总数：16</span><span>主题关键词：hydrothermal liquefaction、biocrude、waste valorization、microalgae、biochar、biorefinery</span><span>排除关键词：medical、building structure</span><span>相关性评分：标题每命中1个主题词 +10分，摘要每命中1个主题词 +3分；本期共6个主题词，理论总分78分</span><span>检索时间：2026-12-07T18:27:36+08:00</span></div>
+      </header>
+      <h2 class="section-title">微藻</h2>
+<article class="paper">
+<h3 class="paper-title">1. Operational mapping of CO2 and O2 mass transfer in a perforated-baffle flat-panel photobioreactor: implications for high-density microalgae cultivation</h3>
+<p class="original-title">(Operational mapping of CO2 and O2 mass transfer in a perforated-baffle flat-panel photobioreactor: implications for high-density microalgae cultivation)</p>
+<p>👤 Aparecido Nivaldo Módenes, Camila Larissa Hinterholz, Daniela Estelita Góes Trigueros, Isabella Cristina Dall’Oglio, Fernando Rodolfo Espinoza‐Quiñones, Alexander Dimitrov Kroumov</p>
+<p>📖 <strong>Biochemical Engineering Journal</strong> | IF: 3.8 | 中科院: 生物学 3区（2025升级版）</p>
+<p>📚 小类分区: 生物工程与应用微生物 3区；工程：化工 3区；部分旧版大类为工程技术 3区</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.bej.2026.110506" target="_blank" rel="noopener">10.1016/j.bej.2026.110506</a></p>
+<p>🎯 相关性得分: 13/78 (标题: microalgae; 摘要: microalgae)</p>
+<p class="summary">🤖 AI摘要：</p>
+<p><strong>研究目的</strong>：本研究针对高密度微藻培养中气液传质可能限制培养效率的问题，旨在建立带穿孔挡板的10 L平板光生物反应器中CO2与O2传质的操作图谱，为同时管理CO2供给、O2去除和泡沫控制提供依据。原摘要未说明具体微藻种类及培养阶段。</p>
+<p><strong>研究方法</strong>：采用部分因子设计，共28个独特实验条件，每个条件重复3次，总计84次测定，实验在不含生物量的条件下进行。考察比气体流量、入口CO2体积分数、消泡剂浓度和相对培养基浓度对KLaO2、KLaCO2以及稳定化相对O2和CO2探针响应的影响，并采用物理约束的广义线性模型分析各因素作用。原摘要未说明温度、光照和挡板几何参数等细节。</p>
+<p><strong>关键结果</strong>：KLaO2范围为14.88至79.32 h-1。在可检测CO2测量范围内（入口CO2为30%至60%），KLaCO2范围为22.56至125.40 h-1；仅通空气时响应低于CO2测量系统可靠检测能力，按&lt;LOD处理而非数值零。气体流量是KLaO2的主要正向因素，相对培养基浓度对KLaCO2的负向作用最强，消泡剂同时降低两个体积传质系数。入口气体组成主要控制稳定化相对O2和CO2响应。</p>
+<p><strong>主要结论</strong>：修订后的操作图谱将传质强度控制与气体组成效应区分开，为在高密度微藻培养生物优化之前选择气体流量、CO2富集、培养基浓度和消泡剂用量提供了非生物流体力学基础。</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">2. Polyethylene glycol-passivated nitrogen-doped carbon dots improved photon conversion and biomass growth of microalgae</h3>
+<p class="original-title">(Polyethylene glycol-passivated nitrogen-doped carbon dots improved photon conversion and biomass growth of microalgae)</p>
+<p>👤 Jiayu Miao, Xi Wang, 梦 岳, Fanwei Meng, Xingming Wu, Shiwei Qin, Cao Kuang, Jun Cheng</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136289" target="_blank" rel="noopener">10.1016/j.biortech.2026.136289</a></p>
+<p>🎯 相关性得分: 10/78 (标题: microalgae; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">3. Microalgae-based biofertilizers for sustainable crop production: A meta-analysis and critical review</h3>
+<p class="original-title">(Microalgae-based biofertilizers for sustainable crop production: A meta-analysis and critical review)</p>
+<p>👤 Sang‐Ah Lee, Huong-Thi Bui, Van Gioi Ha, Ngoc‐Loi Nguyen, 박봉주, Sang-Ah Lee</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136413" target="_blank" rel="noopener">10.1016/j.biortech.2026.136413</a></p>
+<p>🎯 相关性得分: 10/78 (标题: microalgae; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">4. C-di-AMP mediates extracellular polymeric substance composition shift under cold stress: A mechanistic insight into deteriorating settleability of microalgae-bacteria consortium</h3>
+<p class="original-title">(C-di-AMP mediates extracellular polymeric substance composition shift under cold stress: A mechanistic insight into deteriorating settleability of microalgae-bacteria consortium)</p>
+<p>👤 Zhenyu Kong, Yanbing Hu, Qian Bi, Weican Shi, Ayesha Algade Amadu, Mike Yaw Osei-Atweneboana, Shuang Qiu, Shijian Ge</p>
+<p>📖 <strong>Chemical Engineering Journal</strong> | IF: 15.1 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.cej.2026.185074" target="_blank" rel="noopener">10.1016/j.cej.2026.185074</a></p>
+<p>🎯 相关性得分: 10/78 (标题: microalgae; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">5. Prebiotic-microalgal bio-robot capable of precision intestinal braking and retention for targeted therapy of inflammatory bowel disease</h3>
+<p class="original-title">(Prebiotic-microalgal bio-robot capable of precision intestinal braking and retention for targeted therapy of inflammatory bowel disease)</p>
+<p>👤 Ruifeng Luo, Linxin Dai, Peng Zhao, Tianshun Duan, Xuanqi Peng, Fei Gao, Qingwen Zhang, Ruibing Wang, Qian Cheng</p>
+<p>📖 <strong>Science Advances</strong> | IF: 13.9（2025 JIF） | 中科院: 综合性期刊 1区 Top（2025升级版）</p>
+<p>📚 小类分区: 综合性期刊（MULTIDISCIPLINARY SCIENCES）1区</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1126/sciadv.aee6869" target="_blank" rel="noopener">10.1126/sciadv.aee6869</a></p>
+<p>🎯 相关性得分: 3/78 (标题: —; 摘要: microalgae)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">6. Algal-based bioreactor technologies for sustainable removal of emerging pollutants from wastewater</h3>
+<p class="original-title">(Algal-based bioreactor technologies for sustainable removal of emerging pollutants from wastewater)</p>
+<p>👤 Priya Arunkumar</p>
+<p>📖 <strong>Frontiers in Microbiology</strong> | IF: 5.8（2025 JIF） | 中科院: 生物学 2区（2025升级版）</p>
+<p>📚 小类分区: 微生物学 3区；Top状态未提供</p>
+<p>🔗 DOI: <a href="https://doi.org/10.3389/fmicb.2026.1940594" target="_blank" rel="noopener">10.3389/fmicb.2026.1940594</a></p>
+<p>🎯 相关性得分: 3/78 (标题: —; 摘要: microalgae)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<h2 class="section-title">生物炭</h2>
+<article class="paper">
+<h3 class="paper-title">7. Engineered biochar for circular water treatment: From laboratory performance to field-scale implementation</h3>
+<p class="original-title">(Engineered biochar for circular water treatment: From laboratory performance to field-scale implementation)</p>
+<p>👤 Matin Naghizadeh, Elham Jalali, Shahab Maghsoudi, Elizabeth Erasmus, Marietjie Schutte‐Smith, Karel G. von Eschwege, Еrnst H.G. Langner, Elham H. Fini, Hendrik Gideon Visser</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136372" target="_blank" rel="noopener">10.1016/j.biortech.2026.136372</a></p>
+<p>🎯 相关性得分: 16/78 (标题: biochar; 摘要: waste valorization, biochar)</p>
+<p class="summary">🤖 AI摘要：</p>
+<p><strong>研究目的</strong>：该综述旨在检验工程化生物炭（engineered biochar）在实验室中表现出的水处理性能能否转移到实际水处理场景，并将生物质残渣转化为工程化生物炭，以在循环处理系统中整合废物增值、水处理与资源保护。研究采用配对证据审计、成本盈亏平衡判据和证据强度分类来评估这一转移问题。原摘要未说明具体研究地点或应用区域。</p>
+<p><strong>研究方法</strong>：研究基于2019年至2026年发表的文献开展配对证据审计，比较实验室溶液与实际水基质中的去除效果，并采用成本盈亏平衡判据和证据强度分类进行评估。分析重点关注同一生物炭在两种基质中的保留容量，并考察天然有机质造成的位点竞争和孔道堵塞等机制。原摘要未说明具体检索数据库、纳入文献数量或统计分析方法。</p>
+<p><strong>关键结果</strong>：实验室规模去除效率为重金属85-99%、营养物60-95%、有机微污染物70-100%、PFAS 70-95%、微塑料&gt;90%。实际水基质中去除率较低：营养物约低20-40%，重金属约低30-50%（一项骨炭研究），有机微污染物低40-70%；在少数同一生物炭测试两种基质的研究中，保留容量为实验室值的0.45-2.62，因此不支持单一折减系数。生物炭相对活性炭的成本优势取决于有效容量和生命周期末端路径。原摘要未说明具体成本数值或单位。</p>
+<p><strong>主要结论</strong>：工程化生物炭从实验室到实际应用仍受限于预测框架不足、中试规模验证不充分以及缺乏水处理生物炭的标准化认证和碳核算。优先研究方向包括环境相关浓度下的机制解析测试、多年中试研究和针对水处理的浸出标准。原摘要未说明政策实施时间表或规模化应用的具体数量目标。</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">8. Legacy biochar effects alter SOM molecular diversity, increase fungal necromass carbon, and have divergent impacts on SOC</h3>
+<p class="original-title">(Legacy biochar effects alter SOM molecular diversity, increase fungal necromass carbon, and have divergent impacts on SOC)</p>
+<p>👤 Na Luo, Zhuoxi Chen, Aiping Zhang, Ning Hu, Qian Miao, Xiaoying Zhan</p>
+<p>📖 <strong>Frontiers in Microbiology</strong> | IF: 5.8（2025 JIF） | 中科院: 生物学 2区（2025升级版）</p>
+<p>📚 小类分区: 微生物学 3区；Top状态未提供</p>
+<p>🔗 DOI: <a href="https://doi.org/10.3389/fmicb.2026.1998775" target="_blank" rel="noopener">10.3389/fmicb.2026.1998775</a></p>
+<p>🎯 相关性得分: 13/78 (标题: biochar; 摘要: biochar)</p>
+<p class="summary">🤖 AI摘要：</p>
+<p><strong>研究目的</strong>：基于8年田间试验，揭示生物炭施用停止后其遗留效应调控微生物源与植物源碳对土壤有机碳（SOC）形成与稳定的机制，并考察其对SOC、植物源碳、微生物残体碳、养分循环酶活性、基于靶向生物标志物库的土壤有机质（SOM）分子多样性及微生物群落的影响。原摘要未说明更具体的调控机制假设。</p>
+<p><strong>研究方法</strong>：在中国北方开展8年田间试验，设置C0（0 t ha−1 yr−1）、C1（4.5 t ha−1 yr−1）、C2（9 t ha−1 yr−1）、C3（13.5 t ha−1 yr−1）及CS（仅第一年一次性施用13.5 t ha−1）处理；C1—C3在前4年每年施用、后4年不施用。测定SOC、植物源碳（木质素酚）、微生物残体碳、养分循环相关酶活性、基于靶向生物标志物库的SOM分子多样性及微生物群落，并以C0为对照比较。</p>
+<p><strong>关键结果</strong>：8年后仅C3的SOC较C0提高42%，CS的SOC降低18%。C1—C3微生物残体碳较对照增加19%—46%，总木质素酚含量无显著差异；CS木质素酚降低49%，真菌残体碳无显著变化。真菌残体碳估计为细菌残体碳的10—14倍。生物炭处理降低β-N-乙酰氨基葡萄糖苷酶活性。真菌群落结构与SOC组分显著对应，细菌群落则不然。基于生物标志物的SOM分子多样性仅在C3和CS显著下降，而C3的SOC升高。</p>
+<p><strong>主要结论</strong>：生物炭遗留效应主要提高真菌残体碳稳定性，并通过抑制微生物介导的SOC矿化产生影响；其对SOC总量的影响因施用量和施用后时间而异，可表现为正向、中性甚至负向。C3的SOC积累与向微生物源、低多样性生物标志物库转变相关，而非保存复杂的植物源输入。</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">9. Unraveling the multiple mechanisms underlying biochar regulation of coupled iron and phosphorus transformation in red soils</h3>
+<p class="original-title">(Unraveling the multiple mechanisms underlying biochar regulation of coupled iron and phosphorus transformation in red soils)</p>
+<p>👤 Wenze Zhang, Zhao Wang, Yang Liu, Siqi Yang, Christian E. W. Steinberg, Dandan Zhou, Zhuo WEI, Jianhong Huang, Hongbo Peng, Bo Pan</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136403" target="_blank" rel="noopener">10.1016/j.biortech.2026.136403</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">10. Particle-size-dependent biochar reshapes electron transfer and microbial niche differentiation in autotrophic–heterotrophic nitrogen removal systems</h3>
+<p class="original-title">(Particle-size-dependent biochar reshapes electron transfer and microbial niche differentiation in autotrophic–heterotrophic nitrogen removal systems)</p>
+<p>👤 Kexuan Zong, Rui Du, Shenbin Cao, Yongzhen Peng</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136406" target="_blank" rel="noopener">10.1016/j.biortech.2026.136406</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">11. Molecular insights into biochar-mediated extracellular polymeric substances remodeling and enhancing its electron transfer capacity for alleviating salinity inhibition in Anammox systems</h3>
+<p class="original-title">(Molecular insights into biochar-mediated extracellular polymeric substances remodeling and enhancing its electron transfer capacity for alleviating salinity inhibition in Anammox systems)</p>
+<p>👤 Yonggan Li, Wenxia Wang, 秦加福, Zhenguo Chen, Jiayi Li, Yongxing Chen, Yu Zhang, Chao Chen, Xiaojun Wang</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136410" target="_blank" rel="noopener">10.1016/j.biortech.2026.136410</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">12. Multivariate analysis of structure–performance relationships in steam- and CO2-gasified biochars for toluene decomposition under inert conditions relevant to tar removal</h3>
+<p class="original-title">(Multivariate analysis of structure–performance relationships in steam- and CO2-gasified biochars for toluene decomposition under inert conditions relevant to tar removal)</p>
+<p>👤 Nastaran Abbaspour, Andrzej Szlęk, Franz Winter, Agnieszka Korus</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136428" target="_blank" rel="noopener">10.1016/j.biortech.2026.136428</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">13. Surface chemistry regulates the biofilm formation on biochar by altering their interfacial interactions</h3>
+<p class="original-title">(Surface chemistry regulates the biofilm formation on biochar by altering their interfacial interactions)</p>
+<p>👤 Lin Li, Yajuan Tan, Maoli Hu, Jie Chen, Jie Xu, Caihong Liu, Qiang He</p>
+<p>📖 <strong>Chemical Engineering Journal</strong> | IF: 15.1 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.cej.2026.184935" target="_blank" rel="noopener">10.1016/j.cej.2026.184935</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">14. Precursor-oriented design of naturally doped fulvic acid biochar for peroxymonosulfate activation: Non-radical pathway for sulfadiazine degradation in groundwater</h3>
+<p class="original-title">(Precursor-oriented design of naturally doped fulvic acid biochar for peroxymonosulfate activation: Non-radical pathway for sulfadiazine degradation in groundwater)</p>
+<p>👤 Shunyang Li, Chaomeng Dai, Yanping Duan, Junhua Zhang, Yuanhua Jia, Erbin Dong, Zheng Li, Xihua Wang, Yu Zhang, Kah Hon Leong, Swee Pin Yeap</p>
+<p>📖 <strong>Chemical Engineering Journal</strong> | IF: 15.1 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.cej.2026.184944" target="_blank" rel="noopener">10.1016/j.cej.2026.184944</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">15. Iron-assisted pyrolysis coupled with magnetic separation for food-waste biochar production</h3>
+<p class="original-title">(Iron-assisted pyrolysis coupled with magnetic separation for food-waste biochar production)</p>
+<p>👤 Hongming Fu, Jiachen Qian, Xiaoyong Wang, Ying Tao, Chun Chen, Qiyang Xu, Jiang Shunfeng, Min Zhao, Xiangyong Zheng</p>
+<p>📖 <strong>Journal of Cleaner Production</strong> | IF: 11.1 | 中科院: 工程技术 1区</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.jclepro.2026.150147" target="_blank" rel="noopener">10.1016/j.jclepro.2026.150147</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<h2 class="section-title">生物精炼</h2>
+<article class="paper">
+<h3 class="paper-title">16. A novel ternary solvent pretreatment of sugarcane leaves for an integrated biorefinery via enhanced enzymatic hydrolysis and upcycling of dual-functional lignin into green adhesive</h3>
+<p class="original-title">(A novel ternary solvent pretreatment of sugarcane leaves for an integrated biorefinery via enhanced enzymatic hydrolysis and upcycling of dual-functional lignin into green adhesive)</p>
+<p>👤 Samuel Ntakirutimana, Zhao Xiangjie, Wang Kai, Jingliang Xu, Bing‐Zhi Li</p>
+<p>📖 <strong>Chemical Engineering Journal</strong> | IF: 15.1 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.cej.2026.185066" target="_blank" rel="noopener">10.1016/j.cej.2026.185066</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biorefinery; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+    </main>
+    <footer>Literature Radar · 自动生成的每周文献档案</footer>
+  </body>
+</html>
