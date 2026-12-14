@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="文献雷达第 19 期，共 9 篇论文">
+    <title>文献雷达第 19 期 · 2026-12-14</title>
+    <style>
+:root {
+  color-scheme: light;
+  --ink: #18332d;
+  --muted: #60736e;
+  --brand: #147d64;
+  --brand-dark: #0c5c4a;
+  --accent: #d7a848;
+  --line: #dce7e2;
+  --surface: rgba(255, 255, 255, 0.92);
+  --shadow: 0 18px 50px rgba(24, 51, 45, 0.10);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 0%, rgba(20, 125, 100, 0.12), transparent 32rem),
+    linear-gradient(180deg, #f8fbf9 0%, #eef4f1 100%);
+  font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+  line-height: 1.7;
+  min-height: 100vh;
+}
+a { color: inherit; }
+.container { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+.hero { padding: 72px 0 38px; }
+.eyebrow {
+  color: var(--brand);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+h1 { margin: 8px 0 12px; font-size: clamp(2rem, 6vw, 3.8rem); line-height: 1.15; }
+.subtitle { max-width: 680px; color: var(--muted); font-size: 1.05rem; }
+.stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.stat {
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--muted);
+}
+.stat strong { color: var(--ink); }
+.report-grid { display: grid; gap: 18px; padding: 10px 0 72px; }
+.report-card {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.7fr) 1fr auto;
+  gap: 24px;
+  align-items: center;
+  padding: 25px 28px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: 0 8px 24px rgba(24, 51, 45, 0.06);
+  text-decoration: none;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+.report-card:hover, .report-card:focus-visible {
+  transform: translateY(-3px);
+  border-color: rgba(20, 125, 100, 0.45);
+  box-shadow: var(--shadow);
+  outline: none;
+}
+.card-date { font-size: 1.3rem; font-weight: 800; }
+.card-meta { display: flex; flex-wrap: wrap; gap: 10px; color: var(--muted); }
+.card-meta span { padding: 4px 10px; border-radius: 999px; background: #edf6f2; }
+.arrow { color: var(--brand); font-weight: 800; white-space: nowrap; }
+.empty { padding: 48px; border: 1px dashed var(--line); border-radius: 20px; text-align: center; color: var(--muted); }
+.topbar { padding: 22px 0; border-bottom: 1px solid var(--line); background: rgba(248, 251, 249, 0.82); }
+.back-link { color: var(--brand-dark); font-weight: 750; text-decoration: none; }
+.report-shell { padding: 48px 0 80px; }
+.report-header, .paper {
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: 0 8px 28px rgba(24, 51, 45, 0.06);
+}
+.report-header { padding: clamp(24px, 5vw, 44px); margin-bottom: 32px; }
+.report-header h1 { font-size: clamp(1.8rem, 5vw, 3rem); }
+.issue-badge { display: inline-block; padding: 5px 12px; border-radius: 999px; background: #e4f3ed; color: var(--brand-dark); font-weight: 800; }
+.report-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.report-meta span { padding: 7px 12px; border-radius: 10px; background: #f0f5f2; color: var(--muted); }
+.section-title { margin: 38px 0 16px; font-size: 1.45rem; }
+.section-title::before { content: ""; display: inline-block; width: 5px; height: 1.05em; margin-right: 10px; border-radius: 3px; background: var(--accent); vertical-align: -0.12em; }
+.paper { padding: clamp(20px, 4vw, 30px); margin-bottom: 16px; }
+.paper-title { margin: 0 0 12px; font-size: 1.12rem; font-weight: 800; line-height: 1.5; }
+.paper p { margin: 7px 0; color: #405650; }
+.paper .original-title { color: var(--muted); font-style: italic; }
+.paper .summary { margin-top: 14px; padding: 15px 17px; border-left: 4px solid var(--brand); border-radius: 0 12px 12px 0; background: #edf6f2; color: var(--ink); }
+.paper a { color: var(--brand-dark); overflow-wrap: anywhere; }
+footer { padding: 28px 0 48px; color: var(--muted); text-align: center; font-size: 0.9rem; }
+@media (max-width: 700px) {
+  .container { width: min(100% - 24px, 1080px); }
+  .hero { padding-top: 44px; }
+  .report-card { grid-template-columns: 1fr; gap: 10px; padding: 21px; }
+  .arrow { justify-self: start; }
+}
+</style>
+  </head>
+  <body>
+    <nav class="topbar"><div class="container"><a class="back-link" href="../index.html">← 返回历史周报</a></div></nav>
+    <main class="container report-shell">
+      <header class="report-header">
+        <span class="issue-badge">第 19 期 · 共 9 篇</span>
+        <h1>文献雷达周报</h1>
+        <div class="card-date">2026-12-14</div>
+        <div class="report-meta"><span>日期范围：2026-12-07 至 2026-12-14（左闭右开）</span><span>论文总数：9</span><span>主题关键词：hydrothermal liquefaction、biocrude、waste valorization、microalgae、biochar、biorefinery</span><span>排除关键词：medical、building structure</span><span>相关性评分：标题每命中1个主题词 +10分，摘要每命中1个主题词 +3分；本期共6个主题词，理论总分78分</span><span>检索时间：2026-12-15T00:16:58+08:00</span></div>
+      </header>
+      <h2 class="section-title">生物原油</h2>
+<article class="paper">
+<h3 class="paper-title">1. Decanol-Assisted Mild Hydrotreatment of HTL Biocrude for Improved Compatibility with Refinery Distillates</h3>
+<p class="original-title">(Decanol-Assisted Mild Hydrotreatment of HTL Biocrude for Improved Compatibility with Refinery Distillates)</p>
+<p>👤 Gourav Kumar Rath, Jesús David G. Palencia, Ajay Kumar Dalai, Venu Babu Borugadda</p>
+<p>📖 <strong>Industrial &amp; Engineering Chemistry Research</strong> | IF: 3.9 | 中科院: 工程技术 3区（2025升级版）</p>
+<p>📚 小类分区: 工程：化工 3区</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1021/acs.iecr.6c04242" target="_blank" rel="noopener">10.1021/acs.iecr.6c04242</a></p>
+<p>🎯 相关性得分: 16/78 (标题: biocrude; 摘要: hydrothermal liquefaction, biocrude)</p>
+<p class="summary">🤖 AI摘要：</p>
+<p><strong>研究目的</strong>：本研究旨在解决水热液化（HTL）生物原油含氧量高、与烃类物流相容性差而难以在炼油厂共加工的问题，考察癸醇辅助温和加氢处理（m-HDT）作为大麦秸秆来源HTL biocrude-乙醇（1:1）混合物的稳定化步骤，制得可用于后续与炼厂馏分油共加工的中间产物。</p>
+<p><strong>研究方法</strong>：首先筛选六种不同极性的助溶剂，以生物原油溶解性、液体收率和产物组成综合评价，确定1-癸醇效果最佳。随后在180 °C下以硫化NiMo/γAl2O3为催化剂进行温和加氢处理，该催化剂表现优于CoMo/γAl2O3，并对decanol:biocrude:ethanol比例进行优化。采用FTIR和GC-MS分析产物化学组成变化，并考察产物在炼厂馏分油中的分散性及氧化稳定性。</p>
+<p><strong>关键结果</strong>：0.5:1:1配比的液体产物收率达96.5 wt %，而无癸醇混合物为88.4 wt %，液体中保留了进料97.7 wt %的碳。与相同组成但未经处理的含癸醇混合物相比，温和加氢处理使氧含量由16.9 wt %降至15.0 wt %，HHV由32.4 MJ/kg提高至34.4 MJ/kg，黏度减半至8.2 cP，而耗氢量仅为8.6 mmol（占加入氢的5.5%）。FTIR和GC-MS表明发生了羧酸与乙醇的酯化、不饱和酯的加氢以及酚类和羰基化合物的部分转化。处理后产物在炼厂馏分油中的分散比未处理混合物及处理后添加癸醇的无癸醇产物更均匀。</p>
+<p><strong>主要结论</strong>：癸醇辅助温和加氢处理可有效稳定HTL biocrude并改善其与炼厂馏分油的相容性，但产物仍保留高沸点馏分且氧化稳定性低（25 °C下OIT约0.5 h），表明其仅为需进一步升级的稳定化中间产物。</p>
+</article>
+<h2 class="section-title">废弃物资源化</h2>
+<article class="paper">
+<h3 class="paper-title">2. High-Yield CO2-Free Hydrogen Production from Polyethylene via Three-Stage Pyrolysis Using a Molten-Tin Bubble Column Reactor</h3>
+<p class="original-title">(High-Yield CO2-Free Hydrogen Production from Polyethylene via Three-Stage Pyrolysis Using a Molten-Tin Bubble Column Reactor)</p>
+<p>👤 Bang Thanh Le, Son Ich Ngo, Young‐Il Lim, Eunji Lee, Young-Jae Lee, Uendo Lee</p>
+<p>📖 <strong>Energy &amp; Fuels</strong> | IF: 6.0 | 中科院: 工程技术 3区（2025升级版）</p>
+<p>📚 小类分区: 工程：化工 3区；能源与燃料 3区/4区（来源注明随年份浮动）</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1021/acs.energyfuels.6c04858" target="_blank" rel="noopener">10.1021/acs.energyfuels.6c04858</a></p>
+<p>🎯 相关性得分: 3/78 (标题: —; 摘要: waste valorization)</p>
+<p class="summary">🤖 AI摘要：</p>
+<p><strong>研究目的</strong>：本研究旨在通过聚乙烯（PE）热解实现无CO2的高产氢，并实验与数值研究采用熔融Sn的三级反应器系统，以支持塑料废弃物资源化利用和全球可持续发展目标。原摘要未说明其他具体研究目的。</p>
+<p><strong>研究方法</strong>：系统由三级组成：第一级反应器进行PE分解，第二级填充床进行气体加热和非催化进一步裂解，第三级熔融金属气泡柱反应器进行烃类热解。研究开发了一维三级反应器模型，第一级采用化学计量反应，第二级采用非催化反应，第三级同时考虑催化和非催化反应。模型用实验气体组成和氢产率进行验证，相关系数均大于0.99。原摘要未说明具体实验条件、对照组和数值模拟细节。</p>
+<p><strong>关键结果</strong>：在第三级温度976 °C下，三级反应器实验氢产率（YH）达到56.6 ± 1.1%，H2浓度为71.6 vol %（无N2基准）。验证后的模型揭示了反应耦合流体力学特性，包括气含率、气泡上升速度、气泡尺寸和界面表面积，并显示在1000 °C下氢产率可达75%，但该结果仍需实验确认。原摘要未说明其他数值结果。</p>
+<p><strong>主要结论</strong>：本研究证明了一种可行的无CO2路线，可将塑料废弃物升级为高纯度和高产率的氢气。模型与实验气体组成和氢产率高度吻合，相关系数大于0.99，但1000 °C下75%氢产率尚需实验验证。原摘要未说明其他结论。</p>
+</article>
+<h2 class="section-title">生物炭</h2>
+<article class="paper">
+<h3 class="paper-title">3. Nanobiochar-based bacterial volatile formulations with antimicrobial and nematicidal activity against phytopathogens</h3>
+<p class="original-title">(Nanobiochar-based bacterial volatile formulations with antimicrobial and nematicidal activity against phytopathogens)</p>
+<p>👤 Priya Pilania, Anuj Rana, Rahul Kumar Dhaka, Anil Duhan, Arvind Pratap Singh, Sravendra Rana, Chaitra Ganapati Bhat, Łukasz Drewniak</p>
+<p>📖 <strong>Frontiers in Microbiology</strong> | IF: 5.8（2025 JIF） | 中科院: 生物学 2区（2025升级版）</p>
+<p>📚 小类分区: 微生物学 3区；Top状态未提供</p>
+<p>🔗 DOI: <a href="https://doi.org/10.3389/fmicb.2026.1986005" target="_blank" rel="noopener">10.3389/fmicb.2026.1986005</a></p>
+<p>🎯 相关性得分: 13/78 (标题: biochar; 摘要: biochar)</p>
+<p class="summary">🤖 AI摘要：</p>
+<p><strong>研究目的</strong>：细菌挥发性有机化合物（bVOCs）是植物—微生物互作的重要介质，具有抑制植物病原体的潜力，但因扩散快、环境持久性低且缺乏合适载体系统而难以实际应用。本研究评估两株内生细菌Alcaligenes faecalis TS6和Paenalcaligenes suwonensis L5作为抗真菌和杀线虫VOC产生菌的能力，并开发基于纳米生物炭的细菌VOC捕获与递送概念验证系统。</p>
+<p><strong>研究方法</strong>：在体外条件下测定两菌株所产VOC对Fusarium oxysporum、Magnaporthe oryzae、Rhizoctonia solani、Macrophomina phaseolina和Pythium ultimum的生长抑制以及对Meloidogyne incognita二龄幼虫（J2s）的致死作用。将菌株分别培养于Luria bertani agar（LBA）、Murashige and skoog agar（MSA）和Tryptic soy agar（TSA）三种培养基上，在1、3、5天用顶空GC–MS分析VOC谱。比较稻壳纳米生物炭、活性炭与柑橘皮纳米生物炭对VOC的富集效果，并比较盒式系统与瓶式吸附装置的捕获效率，最后测定载VOC柑橘皮提取物的生物活性。</p>
+<p><strong>关键结果</strong>：两菌株VOC在体外抑制F. oxysporum 66%、M. oryzae 70%、R. solani 91%、M. phaseolina 33%和P. ultimum 79%，并使M. incognita J2s死亡率最高达97%。GC–MS显示VOC组成随培养基和培养时间变化，A. faecalis TS6共鉴定出39种化合物，P. suwonensis L5鉴定出31种。柑橘皮纳米生物炭的VOC富集效果优于稻壳纳米生物炭和活性炭，瓶式吸附装置捕获效率高于盒式系统。载VOC柑橘皮提取物对R. solani抑制率最高达72%，并对Xanthomonas oryzae具抗菌活性。</p>
+<p><strong>主要结论</strong>：本研究在体外建立了纳米生物炭辅助捕获细菌VOC的概念验证，表明载VOC材料可保留生物活性，为开发基于微生物挥发物的可持续作物保护制剂提供了基础；原摘要未说明田间试验、制剂稳定性及规模化应用条件。</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">4. Biochar-based carbon dots photocatalyst: mechanistic insights and performance</h3>
+<p class="original-title">(Biochar-based carbon dots photocatalyst: mechanistic insights and performance)</p>
+<p>👤 Xuya Jiang, Jianbiao Liu, Chunxia Jiang, Mei Fang, Chunyan Zhang, Ziwen Bai</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136432" target="_blank" rel="noopener">10.1016/j.biortech.2026.136432</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">5. Fe/Mn-Doped biochar composite immobilization system for enhanced nitrate removal from low C/N ratio Refractory Water: The key role of targeted strain HR5</h3>
+<p class="original-title">(Fe/Mn-Doped biochar composite immobilization system for enhanced nitrate removal from low C/N ratio Refractory Water: The key role of targeted strain HR5)</p>
+<p>👤 Rui Huo, Jingqi Yu, Saiyu Shang, Kexuan Zhang, Youwei Cui, Zhou Shilei</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136435" target="_blank" rel="noopener">10.1016/j.biortech.2026.136435</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">6. Genome-resolved insights into particle-size-dependent anammox performance with magnetic sludge biochar</h3>
+<p class="original-title">(Genome-resolved insights into particle-size-dependent anammox performance with magnetic sludge biochar)</p>
+<p>👤 Yuheng Zhu, Sichen Liu, Guiquan Du, He Yu, 孙法迁, Wei Liu, Huijie Lu, Chongjun Chen</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136437" target="_blank" rel="noopener">10.1016/j.biortech.2026.136437</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">7. Cross-task knowledge transfer-augmented multimodal machine learning for methane yield prediction in biochar-amended anaerobic digestion</h3>
+<p class="original-title">(Cross-task knowledge transfer-augmented multimodal machine learning for methane yield prediction in biochar-amended anaerobic digestion)</p>
+<p>👤 Yu Fu, Chenxi Xu, Bingxin Zhao, Ziyan Yuan, Jiayu Le, Yongliang Zhang, Jianping Su, Yeqing Li</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136439" target="_blank" rel="noopener">10.1016/j.biortech.2026.136439</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<article class="paper">
+<h3 class="paper-title">8. Iron-modified biochar induced metabolic synergy of comammox and denitrification in tidal flow constructed wetlands for remediating polluted surface water</h3>
+<p class="original-title">(Iron-modified biochar induced metabolic synergy of comammox and denitrification in tidal flow constructed wetlands for remediating polluted surface water)</p>
+<p>👤 Ao Xu, Yanyu An, Dawen Gao</p>
+<p>📖 <strong>Bioresource Technology</strong> | IF: 11.4 | 中科院: 工程技术 1区 Top</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.biortech.2026.136460" target="_blank" rel="noopener">10.1016/j.biortech.2026.136460</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biochar; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+<h2 class="section-title">生物精炼</h2>
+<article class="paper">
+<h3 class="paper-title">9. Value-anchored thermochemical biorefinery for affordable clean hydrogen production from woody biomass</h3>
+<p class="original-title">(Value-anchored thermochemical biorefinery for affordable clean hydrogen production from woody biomass)</p>
+<p>👤 Qian Qian, Zhongyang Luo, Boxue Wang, Zhixiang Liu, Caixia Song, Yuanlin Wang, Yunmei Shi, Jiqiang Hu</p>
+<p>📖 <strong>Applied Energy</strong> | IF: 11.0 | 中科院: 工程技术 1区 Top（2025升级版）</p>
+<p>📚 小类分区: 能源与燃料 2区；工程：化工 1区</p>
+<p>🔗 DOI: <a href="https://doi.org/10.1016/j.apenergy.2026.129482" target="_blank" rel="noopener">10.1016/j.apenergy.2026.129482</a></p>
+<p>🎯 相关性得分: 10/78 (标题: biorefinery; 摘要: —)</p>
+<p class="summary">🤖 AI摘要: 暂无（OpenAlex 未提供摘要或摘要生成失败）</p>
+</article>
+    </main>
+    <footer>Literature Radar · 自动生成的每周文献档案</footer>
+  </body>
+</html>
